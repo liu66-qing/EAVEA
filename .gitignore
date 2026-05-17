@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pth
+*.npy
+*.nii
+*.nii.gz
+data/
+checkpoints/
+results/
+logs/
+*.egg-info/
+.eggs/
+dist/
+build/
+.env

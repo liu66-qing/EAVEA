@@ -1,0 +1,45 @@
+{
+  "description": "BTCV split for TAVEA source training. Fixed, DO NOT CHANGE.",
+  "source_train": [
+    "case0001",
+    "case0002",
+    "case0003",
+    "case0004",
+    "case0005",
+    "case0006",
+    "case0007",
+    "case0008",
+    "case0009",
+    "case0010",
+    "case0011",
+    "case0012",
+    "case0013",
+    "case0014",
+    "case0015",
+    "case0016",
+    "case0017",
+    "case0018"
+  ],
+  "source_val": [
+    "case0019",
+    "case0020",
+    "case0021"
+  ],
+  "source_test": [
+    "case0022",
+    "case0023",
+    "case0024"
+  ],
+  "held_out": [
+    "case0025",
+    "case0026",
+    "case0027",
+    "case0028",
+    "case0029",
+    "case0030"
+  ],
+  "num_train": 18,
+  "num_val": 3,
+  "num_test": 3,
+  "notes": "case0003 may be missing. 12 overlapping organs evaluated (portal/splenic vein = background)."
+}

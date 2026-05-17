@@ -1,0 +1,45 @@
+{
+    "description": "Label mapping between BTCV and AMOS for 12 overlapping organs",
+    "num_classes_model": 13,
+    "note": "Model outputs 13 classes (12 organs + background). BTCV portal/splenic vein treated as background during training.",
+
+    "overlapping_organs": [
+        {"name": "spleen", "btcv_id": 1, "amos_id": 1, "model_id": 1, "type": "solid"},
+        {"name": "right_kidney", "btcv_id": 2, "amos_id": 2, "model_id": 2, "type": "solid"},
+        {"name": "left_kidney", "btcv_id": 3, "amos_id": 3, "model_id": 3, "type": "solid"},
+        {"name": "gallbladder", "btcv_id": 4, "amos_id": 4, "model_id": 4, "type": "hollow"},
+        {"name": "esophagus", "btcv_id": 5, "amos_id": 5, "model_id": 5, "type": "tubular"},
+        {"name": "liver", "btcv_id": 6, "amos_id": 6, "model_id": 6, "type": "solid"},
+        {"name": "stomach", "btcv_id": 7, "amos_id": 7, "model_id": 7, "type": "hollow"},
+        {"name": "aorta", "btcv_id": 8, "amos_id": 8, "model_id": 8, "type": "tubular"},
+        {"name": "IVC", "btcv_id": 9, "amos_id": 9, "model_id": 9, "type": "tubular"},
+        {"name": "pancreas", "btcv_id": 11, "amos_id": 10, "model_id": 10, "type": "solid"},
+        {"name": "right_adrenal", "btcv_id": 12, "amos_id": 11, "model_id": 11, "type": "small"},
+        {"name": "left_adrenal", "btcv_id": 13, "amos_id": 12, "model_id": 12, "type": "small"}
+    ],
+
+    "excluded_btcv": [
+        {"name": "portal_splenic_vein", "btcv_id": 10, "reason": "no AMOS equivalent, mapped to background"}
+    ],
+
+    "excluded_amos": [
+        {"name": "duodenum", "amos_id": 13, "reason": "no BTCV equivalent"},
+        {"name": "bladder", "amos_id": 14, "reason": "no BTCV equivalent"},
+        {"name": "prostate_uterus", "amos_id": 15, "reason": "no BTCV equivalent"}
+    ],
+
+    "solid_organs_for_topology": [1, 2, 3, 6, 10],
+    "solid_organ_names": ["spleen", "right_kidney", "left_kidney", "liver", "pancreas"],
+
+    "btcv_to_model": {
+        "0": 0, "1": 1, "2": 2, "3": 3, "4": 4, "5": 5,
+        "6": 6, "7": 7, "8": 8, "9": 9, "10": 0,
+        "11": 10, "12": 11, "13": 12
+    },
+
+    "amos_to_model": {
+        "0": 0, "1": 1, "2": 2, "3": 3, "4": 4, "5": 5,
+        "6": 6, "7": 7, "8": 8, "9": 9, "10": 10, "11": 11, "12": 12,
+        "13": 0, "14": 0, "15": 0
+    }
+}
